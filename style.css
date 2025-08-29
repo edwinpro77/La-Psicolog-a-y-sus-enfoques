@@ -1,0 +1,123 @@
+/* Reset y base */
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #121212;
+  color: #e0e0e0;
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0 1rem 3rem;
+}
+header {
+  text-align: center;
+  padding: 2rem 0;
+  border-bottom: 2px solid #2a2a2a;
+}
+h1 {
+  font-weight: 700;
+  color: #bb86fc;
+  margin: 0;
+}
+h2 {
+  margin-top: 3rem;
+  color: #bb86fc;
+  border-left: 5px solid #6200ee;
+  padding-left: 0.75rem;
+  font-weight: 600;
+}
+
+/* Carousel centrado */
+.carousel {
+  display: flex;
+  overflow-x: auto;
+  gap: 1rem;
+  padding: 1rem 0;
+  scroll-behavior: smooth;
+  justify-content: center;
+  /* hide scrollbar space in some browsers */
+  scrollbar-width: thin;
+  scrollbar-color: #6200eeaa #1a1a1a;
+}
+.carousel::-webkit-scrollbar {
+  height: 8px;
+}
+.carousel::-webkit-scrollbar-thumb {
+  background: #6200eeaa;
+  border-radius: 10px;
+}
+.carousel::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+/* Card estilo */
+.card {
+  background: #1f1f1f;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px #6200ee66;
+  min-width: 220px;
+  max-width: 220px;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  outline: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+  position: relative;
+}
+.card:focus,
+.card:hover {
+  box-shadow: 0 8px 30px #bb86fccc;
+  transform: scale(1.05);
+  z-index: 2;
+}
+
+/* Imagenes iguales y centradas */
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 0.8rem;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Título */
+.card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+  margin: 0 0 0.3rem;
+  color: #ddd;
+}
+
+/* Detalle desplegable */
+.card .detail {
+  font-size: 0.85rem;
+  color: #ccc;
+  margin-top: 0.4rem;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease, padding 0.35s ease;
+  text-align: center;
+  padding: 0 0.5rem;
+  user-select: text;
+}
+
+/* Cuando está activo */
+.card.active .detail {
+  max-height: 300px; /* suficiente para el texto */
+  padding: 0.5rem 0.5rem;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 4rem;
+  font-size: 0.85rem;
+  color: #888;
+}
+

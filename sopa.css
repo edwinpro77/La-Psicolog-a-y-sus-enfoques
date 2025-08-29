@@ -1,0 +1,37 @@
+.sopa-section {
+  margin: 60px auto;
+  padding: 20px;
+  background-color: #1e1e2f;
+  border-radius: 10px;
+  color: #f0a500;
+  max-width: 900px;
+  box-shadow: 0 0 20px rgba(240, 165, 0, 0.3);
+}
+
+#sopa-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+#sopa-canvas {
+  background-color: #2a2a3d;
+  border: 2px solid #f0a500;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#word-list {
+  max-width: 300px;
+}
+
+#word-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+#word-list li {
+  font-size: 16px;
+  padding: 5px 0;
+}
